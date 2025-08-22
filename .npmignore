@@ -1,0 +1,14 @@
+src/
+tests/
+coverage/
+*.tsbuildinfo
+.nyc_output
+.env
+.env.test
+jest.config.js
+tsconfig.*.json
+rollup.config.js
+.eslintrc.js
+.prettierrc
+yarn.lock
+.github/
